@@ -1,0 +1,1 @@
+/// @desc Fazendo a raquete parar na colisão
